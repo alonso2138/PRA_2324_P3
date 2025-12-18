@@ -9,8 +9,6 @@ class Dict {
         V search(std::string key);
         V remove(std::string key);
         int entries();
-
-
 };
 
 #endif
