@@ -9,8 +9,14 @@ class BSNode {
         T elem;
         BSNode<T>* left;
         BSNode<T>* right;
-        friend std::ostream& operator<<(std::ostream &out, const BSNode<T> &bsn);
-        BSNode(T elem, BSNode<T>* left=nullptr, BSNode<T>* right=nullptr);
+
+        BSNode(T elem, BSNode<T>* left=nullptr, BSNode<T>* right=nullptr)
+            : elem(elem), left(left), right(right) {}
+
+        friend std::ostream& operator<<(std::ostream &out, const BSNode<T> &bsn) {
+            out << bsn.elem;
+            return out;
+        }
 };
 
 #endif
