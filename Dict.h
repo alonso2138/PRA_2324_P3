@@ -5,10 +5,11 @@
 template <typename V> 
 class Dict {
     public:
-        void insert(std::string key, V value);
-        V search(std::string key);
-        V remove(std::string key);
-        int entries();
+        virtual ~Dict() = default;
+        virtual void insert(std::string key, V value) = 0;
+        virtual V search(std::string key) = 0;
+        virtual V remove(std::string key) = 0;
+        virtual int entries() = 0;
 };
 
 #endif
